@@ -1,0 +1,14 @@
+# BG list of things the players can do:  
+- trade  
+- farm  
+- alchemy  
+- blacksmithing  
+- cooking  
+- monster slaying  
+- item collecting (dungeon items)  
+- sell  
+- issue and accept quests  
+- chat  
+- party (multiple player system)  
+- marry (couple lives in one house and share inv plus bank)  
+- model houses  
